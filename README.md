@@ -1,11 +1,11 @@
 # nuclide-decay-ml
 
-**Matrix Exponential Solver for Stiff Bateman Decay Chains & Out-of-Sample Nuclear Half-Life Predictor**
-
+**MSimulates radioactive decay chains using matrix math and predicts the half-lives of superheavy elements with machine learning.
 ## Overview
-Radioactive decay chains span over 20 orders of magnitude ($10^{-6}\text{ s}$ to $10^{17}\text{ s}$), making standard explicit ODE solvers (like RK45) numerically stiff. This repository implements:
-1. **Padé Matrix Exponential Solver (BatemanSolver):** Solves $\frac{d\mathbf{N}}{dt} = \mathbf{A}\mathbf{N}$ directly at arbitrary time horizons with machine-precision mass conservation.
-2. **Physics-Informed Half-Life Predictor (LightGBM):** Engineers nuclear shell-closure ("magic numbers"), nucleon pairing parity, and Coulomb scaling terms, validated on strict atomic-number extrapolation ($Z \le 92 \rightarrow Z > 92$) with an out-of-sample MAE of **6.69 orders of magnitude**.
+Radioactive decay is surprisingly hard to simulate on a computer. Some elements vanish in fractions of a second, while others stick around for billions of years—which tends to break standard math solvers.
+I built a small Python project (nuclide-decay-ml) to tackle this from two angles:
+• A fast decay simulator using matrix math so it can jump straight to any point in time without losing accuracy.
+• A machine learning model trained on nuclear physics data to predict the half-lives of superheavy elements it has never seen before.
 
 ## Results
 ![Decay Chain Evolution](assets/decay_chain.png)
