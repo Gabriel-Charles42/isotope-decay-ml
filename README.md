@@ -9,7 +9,7 @@ I built a small Python project (isotope-decay-ml) to tackle this from two angles
 
 Applications : 
 
-I think long term, machine learning will allow humans to discover and synthesise exotic matter (if it hasn't already been done) - predicting radioactive decay allows physicists to make progress towards the (currently theoretical) island of stability and discovering new ways of interacting with our universe. Exotic matter might have properties we couldn't even comprehend, or perhaps we are barely even able to interact with it individually, but with the help of machine learning - our progress as a civilisation can exceed what was once deemed impossible.
+I think long term, machine learning will allow humans to discover and synthesise a variety of exotic matter - predicting radioactive decay allows physicists to make progress towards the (currently theoretical) island of stability and discovering new ways of interacting with our universe. Exotic matter might have properties we couldn't even comprehend, or perhaps we are barely even able to interact with it individually, but with the help of machine learning - our progress as a civilisation can exceed what was once deemed impossible.
 
 Results included below,
 
